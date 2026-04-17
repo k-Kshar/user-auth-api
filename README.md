@@ -1,36 +1,18 @@
-\# User Auth API
+# User Auth API
 
+Простой REST API для аутентификации пользователей.
 
+## Stack
+- FastAPI
+- SQLite
+- SQLAlchemy
+- JWT
 
-Simple REST API for user authentication.
+## Features
+- Регистрация пользователя
+- Вход пользователя
+- JWT-аутентификация
+- Защищённый маршрут (/me)
 
-
-
-\## Stack
-
-\- FastAPI
-
-\- SQLite
-
-\- SQLAlchemy
-
-\- JWT
-
-
-
-\## Features
-
-\- User registration
-
-\- User login
-
-\- JWT authentication
-
-\- Protected route (/me)
-
-
-
-\## Run
-
+## Run
 uvicorn main:app --reload
-
